@@ -4,6 +4,8 @@
 // when the binomial coefficient C(x+y, x) is odd, i.e. Pascal's triangle mod 2
 // — the Sierpinski triangle. No imports, no data, no tricks with exec: one
 // bitwise test, nested joins, and 64x32 characters of fractal fall out.
+// Best One Line of Python — a Sierpinski triangle from a single bitwise test.
+// Entry gate: one line, 84 characters, runs as written under python3.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const oneLiner =
